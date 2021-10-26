@@ -1,0 +1,1 @@
+![query_interaction_image](https://github.com/JohanGamble/sandbox-query/blob/dev_sandbox_query/src/assets/Sandbox-Query-Profile-1-Microsoft-Edge-2021.gif)
