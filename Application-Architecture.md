@@ -1,2 +1,7 @@
-* Python in conjunction with flask will be used for backend processing.
-* Angular based components along with typescript and javascript libraries will be used to process frontend actions.
+* Python in conjunction with flask can be used for backend processing.
+  - Python controllers
+  - Object comparison and derivation
+  - Function selection for WebHooks to trigger derivation
+
+* Angular based components along with typescript and JavaScript libraries will be used to process frontend actions.
+  - A basic view for module selection or user input with cards/ tiles to display information
