@@ -1,1 +1,0 @@
-Events are triggered by user input and are recorded in a type defined object.
