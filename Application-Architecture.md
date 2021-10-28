@@ -1,4 +1,4 @@
-* Python in conjunction with flask can be used for backend processing.
+* Python can be used for backend processing.
   - Python controllers
   - Object comparison and derivation
   - Function selection for WebHooks to trigger derivation
